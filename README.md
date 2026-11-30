@@ -192,6 +192,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [CircleCI](https://github.com/CircleCI-Public/mcp-server-circleci) - Let agents diagnose and fix failing CI builds. `TS` `local` `official`
 - [Buildkite](https://github.com/buildkite/buildkite-mcp-server) - Manage Buildkite pipelines, builds, and jobs. `Go` `local` `official`
 - [Azure DevOps](https://github.com/microsoft/azure-devops-mcp) - Access Azure DevOps boards, repos, and pipelines. `TS` `local` `official`
+- [Buddy.Works](https://buddy.works/docs/ai-agents/mcp) - Run and watch pipelines, deploy to servers, read build logs, and manage sandboxes, packages, and domains in a Buddy workspace. `local/remote` `official`
 - [GitKraken](https://github.com/gitkraken/gk-cli) - CLI and MCP wrapping GitKraken, Jira, GitHub, and GitLab. `TS` `local` `official`
 - [MCP Language Server](https://github.com/isaacphi/mcp-language-server) - Give agents semantic code tools: definitions, references, and diagnostics. `Go` `local`
 - [Gitee](https://github.com/oschina/mcp-gitee) - Repository, issue, and pull-request management for Gitee. `TS` `local` `official`
