@@ -332,6 +332,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Twilio](https://github.com/twilio-labs/mcp) - Send messages and manage phone numbers via Twilio APIs. `TS` `local` `official`
 - [LINE](https://github.com/line/line-bot-mcp-server) - Connect an agent to a LINE Official Account. `TS` `local` `official`
 - [Resend](https://github.com/Hawstein/resend-mcp) - Compose and send email through the Resend API. `TS` `local`
+- [Poptin](https://github.com/Poptin-LTD/Poptin-MCP) - Draft email campaigns, build audience segments, and analyze the performance of existing popups and forms. `remote` `official`
 - [Mailgun](https://github.com/mailgun/mailgun-mcp-server) - Interact with the Mailgun email API for sending and analytics. `TS` `local` `official`
 - [Bluesky](https://github.com/laulauland/bluesky-context-server) - Query and search Bluesky feeds and posts over the AT Protocol. `TS` `local`
 - [Intercom](https://github.com/intercom/intercom-mcp-server) - Search Intercom conversations and contacts. `TS` `remote` `official`
