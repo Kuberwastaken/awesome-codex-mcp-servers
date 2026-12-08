@@ -298,6 +298,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Nomad](https://github.com/kocierik/mcp-nomad) - Manage HashiCorp Nomad jobs and clusters. `Go` `local`
 - [Hetzner Cloud](https://github.com/dkruyt/mcp-hetzner) - Interact with the Hetzner Cloud API. `TS` `local`
 - [SiteGround](https://www.siteground.com/blog/siteground-mcp) - Deploy and manage Node.js apps on SiteGround hosting: launch, update, debug, and roll back from chat; included with a SiteGround account. `remote` `official`
+- [DC Hub](https://dchub.cloud) - Live data-center, power, grid, interconnection-queue and fiber intelligence for site selection, including a daily Data Center Power Index (DCPI). `JS` `local/remote` `official`
 
 ## Monitoring and observability
 
