@@ -185,7 +185,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Git](https://github.com/modelcontextprotocol/servers/tree/main/src/git) - Read, search, and manipulate local Git repositories. `Py` `local` `reference`
 - [Serena](https://github.com/oraios/serena) - Symbol-level code retrieval and editing powered by language servers. `Py` `local`
 - [Context7](https://github.com/upstash/context7) - Inject up-to-date, version-specific library documentation into prompts. `TS` `local/remote` `official`
-- [ContextStream](https://github.com/contextstream/mcp-server) - Shared project context for AI coding agents with code search plus decisions, lessons, and plans. `Rust` `remote` `official`
+- [ContextStream](https://github.com/contextstream/mcp-server) - Shared project context for AI coding agents with code search plus decisions, lessons, and plans; free account with monthly credits. `Rust` `remote` `official`
 - [Desktop Commander](https://github.com/wonderwhy-er/DesktopCommanderMCP) - Terminal control and diff-based file edits across your machine. `TS` `local`
 - [GitLab Duo](https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/) - Built-in GitLab endpoint for projects, issues, merge requests, and pipelines. `Ruby` `remote` `official`
 - [E2B](https://github.com/e2b-dev/mcp-server) - Run LLM-generated code in secure cloud sandboxes. `TS` `local/remote` `official`
@@ -408,7 +408,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Godot](https://github.com/Coding-Solo/godot-mcp) - Launch, run, and debug the Godot game engine. `TS` `local`
 - [Unity](https://github.com/CoderGamester/mcp-unity) - Control and interact with the Unity editor. `C#` `local`
 - [OP.GG](https://github.com/opgginc/opgg-mcp) - Real-time gaming stats across popular titles. `TS` `local/remote` `official`
-- [No Stairs Please](https://nostairsplease.com/mcp) - Search 3,400+ under-400-capacity live music venues with payout terms and booking contacts. `remote`
+- [No Stairs Please](https://nostairsplease.com/mcp) - Search 3,400+ under-400-capacity live music venues; booking contacts and payout terms need a free account or All Access pass. `remote` `official`
 
 ## Science and research
 
