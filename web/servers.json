@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 210,
+  "count": 212,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -1218,6 +1218,16 @@
       "source": "community"
     },
     {
+      "id": "500toolbox",
+      "name": "500Toolbox",
+      "url": "https://www.500toolbox.com/api/mcp",
+      "description": "Convert, compress and process PDF and image files with 30 hosted file tools; free tier of 100 calls a month plus 200 welcome calls, then pay per call.",
+      "category": "Files and document handling",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
       "id": "aws",
       "name": "AWS",
       "url": "https://github.com/awslabs/mcp",
@@ -2114,6 +2124,16 @@
       ],
       "runs": "local",
       "source": "community"
+    },
+    {
+      "id": "vidmoat",
+      "name": "Vidmoat",
+      "url": "https://developer.vidmoat.com/developer/docs/mcp",
+      "description": "Edit video on a real multi-track timeline and render MP4s from Codex; test keys are free, live keys need the $49 a month Studio plan.",
+      "category": "Design and creative",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
     },
     {
       "id": "sequential-thinking",
