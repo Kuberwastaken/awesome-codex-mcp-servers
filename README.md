@@ -380,6 +380,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Mermaid](https://github.com/hustcc/mcp-mermaid) - Generate Mermaid diagrams dynamically. `TS` `local`
 - [shadcn/ui](https://github.com/heilgar/shadcn-ui-mcp-server) - Browse and install shadcn/ui components. `TS` `local`
 - [SlideSpeak](https://github.com/SlideSpeak/slidespeak-mcp) - Create presentations and PowerPoint decks with AI. `Py` `local`
+- [Vidmoat](https://developer.vidmoat.com/developer/docs/mcp) - Edit video on a real multi-track timeline and render MP4s from Codex. `remote` `official`
 
 ## AI, data and analytics
 
