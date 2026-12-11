@@ -282,10 +282,12 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Pandoc](https://github.com/vivekVells/mcp-pandoc) - Convert documents between Markdown, HTML, PDF, and docx. `Py` `local`
 - [Unstructured](https://github.com/Unstructured-IO/UNS-MCP) - Build document parsing and ingestion workflows. `Py` `local/remote` `official`
 - [Cloudinary](https://github.com/cloudinary/mcp-servers) - Upload, transform, analyze, and organize media assets. `TS` `local/remote` `official`
-- [llm-context](https://github.com/cyberchitta/llm-context.py) - Share code and file context with LLMs via MCP or clipboard. `Py` `local`
+- [llm-context](https://github.com/cyberchitta/llm-context.py) - Share code and file context with LLMs via MCP or clipboard.
+- 
+- `Py` `local`
+- [500Toolbox](https://www.500toolbox.com/api/mcp) - Convert, compress and process PDF and image files with 30 hosted file tools. `remote` `official`
 
-## Cloud, infrastructure and devops
-
+## Cloud, infrastructure and devop
 - [AWS](https://github.com/awslabs/mcp) - Suite of servers for AWS services, CDK, cost, docs, and Bedrock. `Py` `local/remote` `official`
 - [Azure](https://github.com/microsoft/mcp) - Access Azure services with Entra ID authentication. `C#` `local` `official`
 - [Cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) - Remote servers across Cloudflare dev, observability, and security. `TS` `remote` `official`
