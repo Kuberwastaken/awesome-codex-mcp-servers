@@ -370,6 +370,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Equibles](https://equibles.com/docs/mcp) - Company filings, fundamentals, earnings call transcripts, institutional holdings, insider trades, and options data; free tier of 100 requests a day with paid plans for more. `C#` `remote` `official`
 - [Alpaca](https://github.com/cesarvarela/alpaca-mcp) - Trade stocks and crypto through Alpaca APIs. `Py` `local`
 - [CoinCap](https://github.com/QuantGeekDev/coincap-mcp) - Real-time cryptocurrency market data, no API key. `TS` `local`
+- [OursMeme](https://github.com/muranwirebaugh-cmyk/ours-mcp) - BNB Chain (Testnet) perpetual futures market data and non-custodial trading via hosted Streamable HTTP MCP (BTC, ETH, and 24/7 Pyth Gold perps, 0-Fee and 0.02% OI-balanced Low-Fee modes, plus Binance Agentic Wallet scoped sessions). `JS` `local/remote` `official`
 
 ## Design and creative
 
