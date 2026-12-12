@@ -350,7 +350,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Atlassian (community)](https://github.com/sooperset/mcp-atlassian) - Self-hostable Jira and Confluence integration. `Py` `local`
 - [Asana](https://developers.asana.com/docs/using-asanas-mcp-server) - Create tasks and search across the Asana Work Graph. `remote` `official`
 - [monday.com](https://github.com/mondaycom/mcp) - Access monday.com boards, items, and workflows. `TS` `local/remote` `official`
-- [Klarr](https://www.klarr.net/en) - Lets independent restaurant owners manage bookings, customers, menus and opening hours from an AI assistant. `remote` `official`
+- [Klarr](https://www.klarr.net/en) - Lets independent restaurant owners manage bookings, customers, menus and opening hours from an AI assistant; paid plans from EUR 29 a month after a free trial. `remote` `official`
 - [ClickUp](https://github.com/taazkareem/clickup-mcp-server) - Manage ClickUp tasks, docs, time tracking, and comments. `TS` `local`
 - [Todoist](https://github.com/abhiz123/todoist-mcp-server) - Manage Todoist tasks with natural language. `TS` `local`
 - [Trello](https://github.com/m0xai/trello-mcp-server) - Work with Trello boards, lists, and cards. `TS` `local`
