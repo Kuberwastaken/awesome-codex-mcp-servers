@@ -341,6 +341,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Mailgun](https://github.com/mailgun/mailgun-mcp-server) - Interact with the Mailgun email API for sending and analytics. `TS` `local` `official`
 - [Bluesky](https://github.com/laulauland/bluesky-context-server) - Query and search Bluesky feeds and posts over the AT Protocol. `TS` `local`
 - [Intercom](https://github.com/intercom/intercom-mcp-server) - Search Intercom conversations and contacts. `TS` `remote` `official`
+- [SeedTopic](https://seedtopic.com/api-docs?lang=en#mcp) - Zero-dependency Python stdio MCP server (`v0.2.0`, offline `--demo` mode) for 0-credit Reddit subreddit rule pre-checks, 3-tier deletion-risk advisories, logged-out visibility verification, and compliant posts and comments. `Py` `local` `official`
 
 ## Productivity and project management
 
