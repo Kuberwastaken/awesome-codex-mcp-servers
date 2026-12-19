@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 198,
+  "count": 213,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -134,7 +134,7 @@
     {
       "id": "nexus",
       "name": "Nexus",
-      "url": "https://github.com/grafbase/nexus",
+      "url": "https://github.com/Nexus-Router/nexus",
       "description": "Gateway that aggregates MCP servers and LLM providers behind one API.",
       "category": "Aggregators and gateways",
       "languages": [
@@ -163,18 +163,6 @@
       "category": "Aggregators and gateways",
       "languages": [
         "Py"
-      ],
-      "runs": "local",
-      "source": "community"
-    },
-    {
-      "id": "mcgravity",
-      "name": "mcgravity",
-      "url": "https://github.com/tigranbs/mcgravity",
-      "description": "Proxy that composes many MCP servers into one load-balanced endpoint.",
-      "category": "Aggregators and gateways",
-      "languages": [
-        "TS"
       ],
       "runs": "local",
       "source": "community"
@@ -237,6 +225,18 @@
         "TS"
       ],
       "runs": "local/remote",
+      "source": "official"
+    },
+    {
+      "id": "contextstream",
+      "name": "ContextStream",
+      "url": "https://github.com/contextstream/mcp-server",
+      "description": "Shared project context for AI coding agents with code search plus decisions, lessons, and plans; free account with monthly credits.",
+      "category": "Developer tools and version control",
+      "languages": [
+        "Rust"
+      ],
+      "runs": "remote",
       "source": "official"
     },
     {
@@ -324,6 +324,16 @@
       "source": "official"
     },
     {
+      "id": "buddy-works",
+      "name": "Buddy.Works",
+      "url": "https://buddy.works/docs/ai-agents/mcp",
+      "description": "Run and watch pipelines, deploy to servers, read build logs, and manage sandboxes, packages, and domains in a Buddy workspace.",
+      "category": "Developer tools and version control",
+      "languages": [],
+      "runs": "local/remote",
+      "source": "official"
+    },
+    {
       "id": "gitkraken",
       "name": "GitKraken",
       "url": "https://github.com/gitkraken/gk-cli",
@@ -358,6 +368,40 @@
       ],
       "runs": "local",
       "source": "official"
+    },
+    {
+      "id": "xmcp-docs",
+      "name": "xmcp Docs",
+      "url": "https://xmcp.dev/docs/guides/xmcp-mcp-server",
+      "description": "Search and read the official xmcp TypeScript framework documentation.",
+      "category": "Developer tools and version control",
+      "languages": [
+        "TS"
+      ],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
+      "id": "graphify",
+      "name": "Graphify",
+      "url": "https://github.com/Graphify-Labs/graphify-codex-plugin",
+      "description": "Shared codebase context from a code knowledge graph: find symbols, trace callers and dependencies, check the impact of a change, and share team memory and pull request review results.",
+      "category": "Developer tools and version control",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
+      "id": "oh-my-android",
+      "name": "Oh My Android",
+      "url": "https://github.com/ateymoori/oh-my-android",
+      "description": "Drive the Android Emulator from an agent: dark mode, locale, GPS, screenshots, and UI inspection on macOS.",
+      "category": "Developer tools and version control",
+      "languages": [
+        "Swift"
+      ],
+      "runs": "local",
+      "source": "community"
     },
     {
       "id": "playwright",
@@ -554,7 +598,7 @@
     {
       "id": "perplexity",
       "name": "Perplexity",
-      "url": "https://github.com/ppl-ai/modelcontextprotocol",
+      "url": "https://github.com/perplexityai/modelcontextprotocol",
       "description": "Real-time web research via Perplexity Sonar models.",
       "category": "Web search and scraping",
       "languages": [
@@ -602,7 +646,7 @@
     {
       "id": "apify",
       "name": "Apify",
-      "url": "https://github.com/apify/actors-mcp-server",
+      "url": "https://github.com/apify/apify-mcp-server",
       "description": "Run thousands of Apify Store scrapers and actors for web data.",
       "category": "Web search and scraping",
       "languages": [
@@ -864,6 +908,16 @@
       "source": "official"
     },
     {
+      "id": "fivetran",
+      "name": "Fivetran",
+      "url": "https://fivetran.com/docs/mcp-server",
+      "description": "Create, monitor, and manage data pipelines; hosted remote server with per-user OAuth, included with all Fivetran accounts.",
+      "category": "Databases and data warehouses",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
       "id": "memory",
       "name": "Memory",
       "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
@@ -1020,6 +1074,18 @@
       "source": "official"
     },
     {
+      "id": "clickhouse-loom",
+      "name": "ClickHouse Loom",
+      "url": "https://github.com/ClickHouse/loom",
+      "description": "Self-hosted code index and agent memory shared by several agents, with saved lessons linked to the definitions they name and flagged when that code changes.",
+      "category": "Knowledge and memory",
+      "languages": [
+        "Py"
+      ],
+      "runs": "local/remote",
+      "source": "official"
+    },
+    {
       "id": "filesystem",
       "name": "Filesystem",
       "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
@@ -1092,6 +1158,18 @@
       "source": "community"
     },
     {
+      "id": "zas-agent",
+      "name": "zas-agent",
+      "url": "https://github.com/soke1556/zas-agent",
+      "description": "Lets a coding agent send screenshots, logs, and files to your phone through encrypted, self-deleting Zas channels.",
+      "category": "Files and document handling",
+      "languages": [
+        "TS"
+      ],
+      "runs": "local",
+      "source": "official"
+    },
+    {
       "id": "pandoc",
       "name": "Pandoc",
       "url": "https://github.com/vivekVells/mcp-pandoc",
@@ -1138,6 +1216,16 @@
       ],
       "runs": "local",
       "source": "community"
+    },
+    {
+      "id": "500toolbox",
+      "name": "500Toolbox",
+      "url": "https://www.500toolbox.com/api/mcp",
+      "description": "Convert, compress and process PDF and image files with 30 hosted file tools; free tier of 100 calls a month plus 200 welcome calls, then pay per call.",
+      "category": "Files and document handling",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
     },
     {
       "id": "aws",
@@ -1296,9 +1384,31 @@
       "source": "community"
     },
     {
+      "id": "siteground",
+      "name": "SiteGround",
+      "url": "https://www.siteground.com/blog/siteground-mcp",
+      "description": "Deploy and manage Node.js apps on SiteGround hosting: launch, update, debug, and roll back from chat; included with a SiteGround account.",
+      "category": "Cloud, infrastructure and devops",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
+      "id": "dc-hub",
+      "name": "DC Hub",
+      "url": "https://dchub.cloud",
+      "description": "Live data-center, power, grid, interconnection-queue and fiber intelligence for site selection, including a daily Data Center Power Index (DCPI).",
+      "category": "Cloud, infrastructure and devops",
+      "languages": [
+        "JS"
+      ],
+      "runs": "local/remote",
+      "source": "official"
+    },
+    {
       "id": "sentry",
       "name": "Sentry",
-      "url": "https://github.com/getsentry/sentry-mcp",
+      "url": "https://github.com/getsentry/toolkit",
       "description": "Retrieve issues, stack traces, and Seer AI analysis.",
       "category": "Monitoring and observability",
       "languages": [
@@ -1322,7 +1432,7 @@
     {
       "id": "axiom",
       "name": "Axiom",
-      "url": "https://github.com/axiomhq/mcp",
+      "url": "https://github.com/axiomhq/mcp-server-axiom",
       "description": "Query observability data using Axiom Processing Language.",
       "category": "Monitoring and observability",
       "languages": [
@@ -1346,7 +1456,7 @@
     {
       "id": "victoriametrics",
       "name": "VictoriaMetrics",
-      "url": "https://github.com/VictoriaMetrics-Community/mcp-victoriametrics",
+      "url": "https://github.com/VictoriaMetrics/mcp-victoriametrics",
       "description": "Query VictoriaMetrics metrics and observability data.",
       "category": "Monitoring and observability",
       "languages": [
@@ -1382,7 +1492,7 @@
     {
       "id": "loki",
       "name": "Loki",
-      "url": "https://github.com/scottlepp/loki-mcp",
+      "url": "https://github.com/grafana-cold-storage/loki-mcp",
       "description": "Query Grafana Loki log data.",
       "category": "Monitoring and observability",
       "languages": [
@@ -1490,7 +1600,7 @@
     {
       "id": "shodan",
       "name": "Shodan",
-      "url": "https://github.com/BurtTheCoder/mcp-shodan",
+      "url": "https://github.com/w0h1v/mcp-shodan",
       "description": "Query Shodan network intelligence with structured output.",
       "category": "Security",
       "languages": [
@@ -1502,7 +1612,7 @@
     {
       "id": "virustotal",
       "name": "VirusTotal",
-      "url": "https://github.com/BurtTheCoder/mcp-virustotal",
+      "url": "https://github.com/w0h1v/mcp-virustotal",
       "description": "Analyze files and URLs via the VirusTotal API.",
       "category": "Security",
       "languages": [
@@ -1608,6 +1718,16 @@
       "source": "community"
     },
     {
+      "id": "poptin",
+      "name": "Poptin",
+      "url": "https://github.com/Poptin-LTD/Poptin-MCP",
+      "description": "Draft email campaigns, build audience segments, and analyze the performance of existing popups and forms.",
+      "category": "Communication",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
       "id": "mailgun",
       "name": "Mailgun",
       "url": "https://github.com/mailgun/mailgun-mcp-server",
@@ -1622,7 +1742,7 @@
     {
       "id": "bluesky",
       "name": "Bluesky",
-      "url": "https://github.com/keturiosakys/bluesky-context-server",
+      "url": "https://github.com/laulauland/bluesky-context-server",
       "description": "Query and search Bluesky feeds and posts over the AT Protocol.",
       "category": "Communication",
       "languages": [
@@ -1710,6 +1830,16 @@
       "source": "official"
     },
     {
+      "id": "klarr",
+      "name": "Klarr",
+      "url": "https://www.klarr.net/en",
+      "description": "Lets independent restaurant owners manage bookings, customers, menus and opening hours from an AI assistant; paid plans from EUR 29 a month after a free trial.",
+      "category": "Productivity and project management",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
       "id": "clickup",
       "name": "ClickUp",
       "url": "https://github.com/taazkareem/clickup-mcp-server",
@@ -1760,7 +1890,7 @@
     {
       "id": "apple-reminders",
       "name": "Apple Reminders",
-      "url": "https://github.com/FradSer/mcp-server-apple-reminders",
+      "url": "https://github.com/FradSer/mcp-server-apple-events",
       "description": "Interact with Apple Reminders on macOS.",
       "category": "Productivity and project management",
       "languages": [
@@ -1806,7 +1936,7 @@
     {
       "id": "stripe",
       "name": "Stripe",
-      "url": "https://github.com/stripe/agent-toolkit",
+      "url": "https://github.com/stripe/ai",
       "description": "Manage payments, billing, and customers via the Stripe API.",
       "category": "Finance and payments",
       "languages": [
@@ -1876,6 +2006,18 @@
       "source": "community"
     },
     {
+      "id": "equibles",
+      "name": "Equibles",
+      "url": "https://equibles.com/docs/mcp",
+      "description": "Company filings, fundamentals, earnings call transcripts, institutional holdings, insider trades, and options data; free tier of 100 requests a day with paid plans for more.",
+      "category": "Finance and payments",
+      "languages": [
+        "C#"
+      ],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
       "id": "alpaca",
       "name": "Alpaca",
       "url": "https://github.com/cesarvarela/alpaca-mcp",
@@ -1924,7 +2066,7 @@
     {
       "id": "blender",
       "name": "Blender",
-      "url": "https://github.com/ahujasid/blender-mcp",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
       "description": "Control Blender for 3D modeling and scene creation.",
       "category": "Design and creative",
       "languages": [
@@ -1994,6 +2136,16 @@
       "source": "community"
     },
     {
+      "id": "vidmoat",
+      "name": "Vidmoat",
+      "url": "https://developer.vidmoat.com/developer/docs/mcp",
+      "description": "Edit video on a real multi-track timeline and render MP4s from Codex; test keys are free, live keys need the $49 a month Studio plan.",
+      "category": "Design and creative",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
       "id": "sequential-thinking",
       "name": "Sequential Thinking",
       "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
@@ -2030,6 +2182,18 @@
       "source": "community"
     },
     {
+      "id": "runapi",
+      "name": "RunAPI",
+      "url": "https://github.com/runapi-ai/mcp",
+      "description": "Discover models, check pricing, create paid media tasks, and inspect RunAPI account balance.",
+      "category": "AI, data and analytics",
+      "languages": [
+        "TS"
+      ],
+      "runs": "local",
+      "source": "official"
+    },
+    {
       "id": "google-analytics",
       "name": "Google Analytics",
       "url": "https://github.com/googleanalytics/google-analytics-mcp",
@@ -2040,18 +2204,6 @@
       ],
       "runs": "local",
       "source": "official"
-    },
-    {
-      "id": "mindsdb",
-      "name": "MindsDB",
-      "url": "https://github.com/mindsdb/mindsdb",
-      "description": "Query and unify data across platforms as one MCP server.",
-      "category": "AI, data and analytics",
-      "languages": [
-        "Py"
-      ],
-      "runs": "local/remote",
-      "source": "community"
     },
     {
       "id": "vectorize",
@@ -2246,6 +2398,16 @@
       "source": "official"
     },
     {
+      "id": "no-stairs-please",
+      "name": "No Stairs Please",
+      "url": "https://nostairsplease.com/mcp",
+      "description": "Search 3,400+ under-400-capacity live music venues; booking contacts and payout terms need a free account or All Access pass.",
+      "category": "Media and entertainment",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
       "id": "arxiv",
       "name": "ArXiv",
       "url": "https://github.com/blazickjp/arxiv-mcp-server",
@@ -2344,7 +2506,7 @@
     {
       "id": "coreflux-mqtt",
       "name": "Coreflux MQTT",
-      "url": "https://github.com/CorefluxCommunity/CorefluxMCPServer",
+      "url": "https://github.com/CorefluxCommunity/Coreflux-MQTT-MCP-Server",
       "description": "MQTT automation hub for interacting with IoT devices.",
       "category": "Everything else",
       "languages": [

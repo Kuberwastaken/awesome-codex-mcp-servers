@@ -185,6 +185,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Git](https://github.com/modelcontextprotocol/servers/tree/main/src/git) - Read, search, and manipulate local Git repositories. `Py` `local` `reference`
 - [Serena](https://github.com/oraios/serena) - Symbol-level code retrieval and editing powered by language servers. `Py` `local`
 - [Context7](https://github.com/upstash/context7) - Inject up-to-date, version-specific library documentation into prompts. `TS` `local/remote` `official`
+- [ContextStream](https://github.com/contextstream/mcp-server) - Shared project context for AI coding agents with code search plus decisions, lessons, and plans; free account with monthly credits. `Rust` `remote` `official`
 - [Desktop Commander](https://github.com/wonderwhy-er/DesktopCommanderMCP) - Terminal control and diff-based file edits across your machine. `TS` `local`
 - [GitLab Duo](https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/) - Built-in GitLab endpoint for projects, issues, merge requests, and pipelines. `Ruby` `remote` `official`
 - [E2B](https://github.com/e2b-dev/mcp-server) - Run LLM-generated code in secure cloud sandboxes. `TS` `local/remote` `official`
@@ -192,6 +193,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [CircleCI](https://github.com/CircleCI-Public/mcp-server-circleci) - Let agents diagnose and fix failing CI builds. `TS` `local` `official`
 - [Buildkite](https://github.com/buildkite/buildkite-mcp-server) - Manage Buildkite pipelines, builds, and jobs. `Go` `local` `official`
 - [Azure DevOps](https://github.com/microsoft/azure-devops-mcp) - Access Azure DevOps boards, repos, and pipelines. `TS` `local` `official`
+- [Buddy.Works](https://buddy.works/docs/ai-agents/mcp) - Run and watch pipelines, deploy to servers, read build logs, and manage sandboxes, packages, and domains in a Buddy workspace. `local/remote` `official`
 - [GitKraken](https://github.com/gitkraken/gk-cli) - CLI and MCP wrapping GitKraken, Jira, GitHub, and GitLab. `TS` `local` `official`
 - [MCP Language Server](https://github.com/isaacphi/mcp-language-server) - Give agents semantic code tools: definitions, references, and diagnostics. `Go` `local`
 - [Gitee](https://github.com/oschina/mcp-gitee) - Repository, issue, and pull-request management for Gitee. `TS` `local` `official`
@@ -249,6 +251,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [NocoDB](https://github.com/edwinbernadus/nocodb-mcp-server) - Read and write NocoDB database records. `JS` `local`
 - [Elasticsearch](https://github.com/elastic/mcp-server-elasticsearch) - Natural-language search over Elasticsearch data. `TS` `local` `official`
 - [Tinybird](https://github.com/tinybirdco/mcp-tinybird) - Query the Tinybird serverless ClickHouse analytics platform. `Py` `local` `official`
+- [Fivetran](https://fivetran.com/docs/mcp-server) - Create, monitor, and manage data pipelines; hosted remote server with per-user OAuth, included with all Fivetran accounts. `remote` `official`
 
 ## Knowledge and memory
 
@@ -265,6 +268,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Apple Notes](https://github.com/sirmews/apple-notes-mcp) - Read from the local Apple Notes database on macOS. `Py` `local`
 - [Logseq](https://github.com/apw124/logseq-mcp) - Interact with a Logseq knowledge graph. `Py` `local`
 - [Graphlit](https://github.com/graphlit/graphlit-mcp-server) - Ingest Slack, Gmail, and web content into a searchable knowledge base. `TS` `local/remote` `official`
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted code index and agent memory shared by several agents, with saved lessons linked to the definitions they name and flagged when that code changes. `Py` `local/remote` `official`
 - [Enhanciar](https://github.com/enhanciar/enhanciar-mcp) - Ask questions over a team's Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with source links, and propose follow-ups for a person to approve. `Py` `remote` `official`
 
 ## Files and document handling
@@ -275,10 +279,12 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Google Drive](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gdrive) - File access and search for Google Drive. `TS` `local` `archived`
 - [Microsoft 365](https://github.com/softeria/ms-365-mcp-server) - Access Microsoft 365 files, mail, and calendar via Graph API. `TS` `local`
 - [Box](https://github.com/hmk/box-mcp-server) - Search and read files in Box. `JS` `local`
+- [zas-agent](https://github.com/soke1556/zas-agent) - Lets a coding agent send screenshots, logs, and files to your phone through encrypted, self-deleting Zas channels. `TS` `local` `official`
 - [Pandoc](https://github.com/vivekVells/mcp-pandoc) - Convert documents between Markdown, HTML, PDF, and docx. `Py` `local`
 - [Unstructured](https://github.com/Unstructured-IO/UNS-MCP) - Build document parsing and ingestion workflows. `Py` `local/remote` `official`
 - [Cloudinary](https://github.com/cloudinary/mcp-servers) - Upload, transform, analyze, and organize media assets. `TS` `local/remote` `official`
 - [llm-context](https://github.com/cyberchitta/llm-context.py) - Share code and file context with LLMs via MCP or clipboard. `Py` `local`
+- [500Toolbox](https://www.500toolbox.com/api/mcp) - Convert, compress and process PDF and image files with 30 hosted file tools; free tier of 100 calls a month plus 200 welcome calls, then pay per call. `remote` `official`
 
 ## Cloud, infrastructure and devops
 
@@ -295,6 +301,8 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Netlify](https://github.com/netlify/netlify-mcp) - Create, build, deploy, and manage Netlify sites. `TS` `local` `official`
 - [Nomad](https://github.com/kocierik/mcp-nomad) - Manage HashiCorp Nomad jobs and clusters. `Go` `local`
 - [Hetzner Cloud](https://github.com/dkruyt/mcp-hetzner) - Interact with the Hetzner Cloud API. `TS` `local`
+- [SiteGround](https://www.siteground.com/blog/siteground-mcp) - Deploy and manage Node.js apps on SiteGround hosting: launch, update, debug, and roll back from chat; included with a SiteGround account. `remote` `official`
+- [DC Hub](https://dchub.cloud) - Live data-center, power, grid, interconnection-queue and fiber intelligence for site selection, including a daily Data Center Power Index (DCPI). `JS` `local/remote` `official`
 
 ## Monitoring and observability
 
@@ -330,6 +338,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Twilio](https://github.com/twilio-labs/mcp) - Send messages and manage phone numbers via Twilio APIs. `TS` `local` `official`
 - [LINE](https://github.com/line/line-bot-mcp-server) - Connect an agent to a LINE Official Account. `TS` `local` `official`
 - [Resend](https://github.com/Hawstein/resend-mcp) - Compose and send email through the Resend API. `TS` `local`
+- [Poptin](https://github.com/Poptin-LTD/Poptin-MCP) - Draft email campaigns, build audience segments, and analyze the performance of existing popups and forms. `remote` `official`
 - [Mailgun](https://github.com/mailgun/mailgun-mcp-server) - Interact with the Mailgun email API for sending and analytics. `TS` `local` `official`
 - [Bluesky](https://github.com/laulauland/bluesky-context-server) - Query and search Bluesky feeds and posts over the AT Protocol. `TS` `local`
 - [Intercom](https://github.com/intercom/intercom-mcp-server) - Search Intercom conversations and contacts. `TS` `remote` `official`
@@ -342,6 +351,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Atlassian (community)](https://github.com/sooperset/mcp-atlassian) - Self-hostable Jira and Confluence integration. `Py` `local`
 - [Asana](https://developers.asana.com/docs/using-asanas-mcp-server) - Create tasks and search across the Asana Work Graph. `remote` `official`
 - [monday.com](https://github.com/mondaycom/mcp) - Access monday.com boards, items, and workflows. `TS` `local/remote` `official`
+- [Klarr](https://www.klarr.net/en) - Lets independent restaurant owners manage bookings, customers, menus and opening hours from an AI assistant; paid plans from EUR 29 a month after a free trial. `remote` `official`
 - [ClickUp](https://github.com/taazkareem/clickup-mcp-server) - Manage ClickUp tasks, docs, time tracking, and comments. `TS` `local`
 - [Todoist](https://github.com/abhiz123/todoist-mcp-server) - Manage Todoist tasks with natural language. `TS` `local`
 - [Trello](https://github.com/m0xai/trello-mcp-server) - Work with Trello boards, lists, and cards. `TS` `local`
@@ -359,6 +369,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Chargebee](https://github.com/chargebee/agentkit) - Connect agents to the Chargebee subscription-billing platform. `TS` `local` `official`
 - [CoinGecko](https://github.com/coingecko/coingecko-typescript) - Crypto price and market data across coins and exchanges. `TS` `local/remote` `official`
 - [Financial Datasets](https://github.com/financial-datasets/mcp-server) - Stock-market and fundamentals data built for agents. `Py` `local`
+- [Equibles](https://equibles.com/docs/mcp) - Company filings, fundamentals, earnings call transcripts, institutional holdings, insider trades, and options data; free tier of 100 requests a day with paid plans for more. `C#` `remote` `official`
 - [Alpaca](https://github.com/cesarvarela/alpaca-mcp) - Trade stocks and crypto through Alpaca APIs. `Py` `local`
 - [CoinCap](https://github.com/QuantGeekDev/coincap-mcp) - Real-time cryptocurrency market data, no API key. `TS` `local`
 
@@ -372,6 +383,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Mermaid](https://github.com/hustcc/mcp-mermaid) - Generate Mermaid diagrams dynamically. `TS` `local`
 - [shadcn/ui](https://github.com/heilgar/shadcn-ui-mcp-server) - Browse and install shadcn/ui components. `TS` `local`
 - [SlideSpeak](https://github.com/SlideSpeak/slidespeak-mcp) - Create presentations and PowerPoint decks with AI. `Py` `local`
+- [Vidmoat](https://developer.vidmoat.com/developer/docs/mcp) - Edit video on a real multi-track timeline and render MP4s from Codex; test keys are free, live keys need the $49 a month Studio plan. `remote` `official`
 
 ## AI, data and analytics
 
@@ -380,7 +392,6 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Hugging Face Spaces](https://github.com/evalstate/mcp-hfspace) - Use Hugging Face Spaces for image, audio, and text models. `TS` `local`
 - [RunAPI](https://github.com/runapi-ai/mcp) - Discover models, check pricing, create paid media tasks, and inspect RunAPI account balance. `TS` `local` `official`
 - [Google Analytics](https://github.com/googleanalytics/google-analytics-mcp) - Query GA4 analytics data. `Py` `local` `official`
-- [MindsDB](https://github.com/mindsdb/mindsdb) - Query and unify data across platforms as one MCP server. `Py` `local/remote`
 - [Vectorize](https://github.com/vectorize-io/vectorize-mcp-server) - Retrieval, deep research, and Markdown extraction over Vectorize. `JS` `local/remote` `official`
 - [ZenML](https://github.com/zenml-io/mcp-zenml) - Query MLOps and LLMOps pipelines in ZenML. `Py` `local` `official`
 - [Chronulus AI](https://github.com/ChronulusAI/chronulus-mcp) - Multimodal forecasting and prediction across arbitrary inputs. `Py` `local`
@@ -403,6 +414,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Godot](https://github.com/Coding-Solo/godot-mcp) - Launch, run, and debug the Godot game engine. `TS` `local`
 - [Unity](https://github.com/CoderGamester/mcp-unity) - Control and interact with the Unity editor. `C#` `local`
 - [OP.GG](https://github.com/opgginc/opgg-mcp) - Real-time gaming stats across popular titles. `TS` `local/remote` `official`
+- [No Stairs Please](https://nostairsplease.com/mcp) - Search 3,400+ under-400-capacity live music venues; booking contacts and payout terms need a free account or All Access pass. `remote` `official`
 
 ## Science and research
 
