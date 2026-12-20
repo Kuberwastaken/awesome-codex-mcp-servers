@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 214,
+  "count": 215,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -1081,6 +1081,16 @@
         "Py"
       ],
       "runs": "local/remote",
+      "source": "official"
+    },
+    {
+      "id": "remynd",
+      "name": "ReMynd",
+      "url": "https://remyndai.com",
+      "description": "Desktop app that gives a Mac or Windows machine a searchable memory of what you have seen, capturing the active window and transcribing audio on-device, with MCP access on the free plan.",
+      "category": "Knowledge and memory",
+      "languages": [],
+      "runs": "local",
       "source": "official"
     },
     {
