@@ -396,7 +396,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Vectorize](https://github.com/vectorize-io/vectorize-mcp-server) - Retrieval, deep research, and Markdown extraction over Vectorize. `JS` `local/remote` `official`
 - [ZenML](https://github.com/zenml-io/mcp-zenml) - Query MLOps and LLMOps pipelines in ZenML. `Py` `local` `official`
 - [Chronulus AI](https://github.com/ChronulusAI/chronulus-mcp) - Multimodal forecasting and prediction across arbitrary inputs. `Py` `local`
-- [ASOAPI](https://github.com/Weld00/open-aso) - App Store top grossing and breakout charts, 1-star review pain-point mining, and keyword intelligence across 8+ markets. `JS` `remote` `official`
+- [ASOAPI](https://asoapi.dev/mcp) - Query App Store and Google Play top grossing and breakout charts, 1-star review pain points, and keyword intelligence across 8+ markets; works with or without an API key, with 100 free credits then packs from USD 12. `remote` `official`
 
 ## Maps and location
 

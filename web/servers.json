@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 215,
+  "count": 216,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -2258,6 +2258,16 @@
       ],
       "runs": "local",
       "source": "community"
+    },
+    {
+      "id": "asoapi",
+      "name": "ASOAPI",
+      "url": "https://asoapi.dev/mcp",
+      "description": "Query App Store and Google Play top grossing and breakout charts, 1-star review pain points, and keyword intelligence across 8+ markets; works with or without an API key, with 100 free credits then packs from USD 12.",
+      "category": "AI, data and analytics",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
     },
     {
       "id": "google-maps",
