@@ -1404,13 +1404,13 @@
     {
       "id": "dc-hub",
       "name": "DC Hub",
-      "url": "https://dchub.cloud",
-      "description": "Live data-center, power, grid, interconnection-queue and fiber intelligence for site selection, including a daily Data Center Power Index (DCPI).",
+      "url": "https://gitlab.com/azmartone671/dchub-mcp-server",
+      "description": "Live data-center, power, grid, interconnection-queue and fiber intelligence for site selection, including a daily Data Center Power Index (DCPI); free plan with daily limits, credit packs from USD 5.",
       "category": "Cloud, infrastructure and devops",
       "languages": [
-        "JS"
+        "TS"
       ],
-      "runs": "local/remote",
+      "runs": "remote",
       "source": "official"
     },
     {
