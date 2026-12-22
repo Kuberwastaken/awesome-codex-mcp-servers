@@ -168,6 +168,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [MetaMCP](https://github.com/metatool-ai/metamcp) - Aggregate MCP servers into namespaced endpoints with middleware, auth, and a GUI. `TS` `local/remote`
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) - Run and manage MCP servers as isolated, signed Docker containers. `Go` `local/remote` `official`
 - [mcp-proxy](https://github.com/sparfenyuk/mcp-proxy) - Bridge stdio and SSE/streamable-HTTP so any server reaches any client. `Py` `local`
+- [PromptHelper Companion](https://github.com/geist-dot/prompthelper-companion) - Proxy headless Codex app-server threads with protocol-level prompt profile injection, blind alignment, sandbox enforcement, and an optional OAuth 2.0 + PKCE HTTP bridge for remote clients. `Py` `local/remote`
 - [MCP Context Forge](https://github.com/IBM/mcp-context-forge) - Federate REST, MCP, and A2A tools behind a single gateway. `Py` `remote`
 - [agentgateway](https://github.com/agentgateway/agentgateway) - Data-plane proxy for agents and MCP with security and governance controls. `Rust` `remote`
 - [Klavis](https://github.com/Klavis-AI/klavis) - Hosted or self-hosted platform that serves and manages MCP integrations at scale. `Py` `local/remote`
