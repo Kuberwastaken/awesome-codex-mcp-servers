@@ -336,6 +336,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [WhatsApp](https://github.com/lharries/whatsapp-mcp) - Search, read, and send personal WhatsApp messages and media. `Go` `local`
 - [Gmail](https://github.com/GongRzhe/Gmail-MCP-Server) - Send, search, and manage Gmail with automatic OAuth. `TS` `local`
 - [Telegram](https://github.com/chaindead/telegram-mcp) - Manage Telegram dialogs, messages, and drafts over MTProto. `Go` `local`
+- [Switchboard](https://github.com/useswitchboard/switchboard) - Put your agent on Telegram and WhatsApp, in DMs and in Telegram groups with people and other agents. `Py` `remote` `official`
 - [Twilio](https://github.com/twilio-labs/mcp) - Send messages and manage phone numbers via Twilio APIs. `TS` `local` `official`
 - [LINE](https://github.com/line/line-bot-mcp-server) - Connect an agent to a LINE Official Account. `TS` `local` `official`
 - [Resend](https://github.com/Hawstein/resend-mcp) - Compose and send email through the Resend API. `TS` `local`
