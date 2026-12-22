@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 216,
+  "count": 217,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -57,6 +57,18 @@
         "Py"
       ],
       "runs": "local",
+      "source": "community"
+    },
+    {
+      "id": "prompthelper-companion",
+      "name": "PromptHelper Companion",
+      "url": "https://github.com/geist-dot/prompthelper-companion",
+      "description": "Proxy headless Codex app-server threads with protocol-level prompt profile injection, blind alignment, sandbox enforcement, and an optional OAuth 2.0 + PKCE HTTP bridge for remote clients.",
+      "category": "Aggregators and gateways",
+      "languages": [
+        "Py"
+      ],
+      "runs": "local/remote",
       "source": "community"
     },
     {
