@@ -394,6 +394,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Hugging Face Spaces](https://github.com/evalstate/mcp-hfspace) - Use Hugging Face Spaces for image, audio, and text models. `TS` `local`
 - [RunAPI](https://github.com/runapi-ai/mcp) - Discover models, check pricing, create paid media tasks, and inspect RunAPI account balance. `TS` `local` `official`
 - [Google Analytics](https://github.com/googleanalytics/google-analytics-mcp) - Query GA4 analytics data. `Py` `local` `official`
+- [A7s Analytics (A7s.ai)](https://a7s.ai/docs/mcp) - Query web and AI crawler traffic, conversion funnels, Search Console radars, and net revenue attribution over Streamable HTTP (OAuth 2.1 PKCE or API key); $0 tier covers 5 sites, 100K human pageviews/month, and 100 MCP/API queries/month with no credit card, and paid plans add higher quotas and native payment connectors. `remote` `official`
 - [Vectorize](https://github.com/vectorize-io/vectorize-mcp-server) - Retrieval, deep research, and Markdown extraction over Vectorize. `JS` `local/remote` `official`
 - [ZenML](https://github.com/zenml-io/mcp-zenml) - Query MLOps and LLMOps pipelines in ZenML. `Py` `local` `official`
 - [Chronulus AI](https://github.com/ChronulusAI/chronulus-mcp) - Multimodal forecasting and prediction across arbitrary inputs. `Py` `local`
