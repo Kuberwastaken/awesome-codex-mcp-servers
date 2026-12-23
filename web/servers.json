@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 217,
+  "count": 219,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -2176,6 +2176,18 @@
       "source": "official"
     },
     {
+      "id": "martllm",
+      "name": "MartLLM",
+      "url": "https://github.com/AL-Global-Org/martllm",
+      "description": "Generate images, video, music, and speech from one market of providers, with each call quoted first at a hard maximum; prepaid only, with credit from USD 5 and no free tier.",
+      "category": "Design and creative",
+      "languages": [
+        "C#"
+      ],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
       "id": "sequential-thinking",
       "name": "Sequential Thinking",
       "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
@@ -2233,6 +2245,16 @@
         "Py"
       ],
       "runs": "local",
+      "source": "official"
+    },
+    {
+      "id": "a7s-analytics",
+      "name": "A7s Analytics",
+      "url": "https://a7s.ai/docs/mcp",
+      "description": "Query web and AI crawler traffic, conversion funnels, Search Console radars, and net revenue attribution; free tier covers 5 sites, 100K pageviews a month and 100 MCP queries a month, with paid plans above that.",
+      "category": "AI, data and analytics",
+      "languages": [],
+      "runs": "remote",
       "source": "official"
     },
     {
