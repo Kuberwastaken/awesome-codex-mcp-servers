@@ -348,10 +348,10 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 ## Productivity and project management
 
 - [Notion](https://github.com/makenotion/notion-mcp-server) - Read and write Notion pages, databases, blocks, and comments. `TS` `local/remote` `official`
-- [Linear](https://linear.app/docs/mcp) - Manage Linear issues, projects, and cycles. `remote` `official`
-- [Atlassian](https://github.com/atlassian/atlassian-mcp-server) - Access Jira, Confluence, and Bitbucket via OAuth. `remote` `official`
+- [Linear](https://linear.app/docs/mcp) - Manage Linear issues, projects, and cycles; free plan, then Basic from USD 10 per user a month billed yearly. `remote` `official`
+- [Atlassian](https://github.com/atlassian/atlassian-mcp-server) - Access Jira, Confluence, and Bitbucket via OAuth; free for up to 10 users, then Standard from USD 8.48 per user a month. `remote` `official`
 - [Atlassian (community)](https://github.com/sooperset/mcp-atlassian) - Self-hostable Jira and Confluence integration. `Py` `local`
-- [Asana](https://developers.asana.com/docs/using-asanas-mcp-server) - Create tasks and search across the Asana Work Graph. `remote` `official`
+- [Asana](https://developers.asana.com/docs/using-asanas-mcp-server) - Create tasks and search across the Asana Work Graph; free Personal plan for up to two people, Starter from USD 10.99 per user a month billed annually. `remote` `official`
 - [monday.com](https://github.com/mondaycom/mcp) - Access monday.com boards, items, and workflows. `TS` `local/remote` `official`
 - [Klarr](https://www.klarr.net/en) - Lets independent restaurant owners manage bookings, customers, menus and opening hours from an AI assistant; paid plans from EUR 29 a month after a free trial. `remote` `official`
 - [ClickUp](https://github.com/taazkareem/clickup-mcp-server) - Manage ClickUp tasks, docs, time tracking, and comments. `TS` `local`
@@ -359,7 +359,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Trello](https://github.com/m0xai/trello-mcp-server) - Work with Trello boards, lists, and cards. `TS` `local`
 - [Google Calendar](https://github.com/nspady/google-calendar-mcp) - Manage Google Calendar events with conflict detection. `TS` `local`
 - [Apple Reminders](https://github.com/FradSer/mcp-server-apple-events) - Interact with Apple Reminders on macOS. `TS` `local`
-- [Zapier](https://zapier.com/mcp) - Connect agents to thousands of apps for actions and triggers. `remote` `official`
+- [Zapier](https://zapier.com/mcp) - Connect agents to thousands of apps for actions and triggers; free plan runs 100 tasks a month, Professional from USD 19.99 a month billed annually. `remote` `official`
 - [Taskade](https://github.com/taskade/mcp) - Manage Taskade tasks, projects, and workspaces. `TS` `local/remote` `official`
 - [Webflow](https://github.com/webflow/mcp-server) - Design, structure, and manage Webflow sites via the Data API. `TS` `local/remote` `official`
 
