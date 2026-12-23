@@ -374,6 +374,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Equibles](https://equibles.com/docs/mcp) - Company filings, fundamentals, earnings call transcripts, institutional holdings, insider trades, and options data; free tier of 100 requests a day with paid plans for more. `C#` `remote` `official`
 - [Alpaca](https://github.com/cesarvarela/alpaca-mcp) - Trade stocks and crypto through Alpaca APIs. `Py` `local`
 - [CoinCap](https://github.com/QuantGeekDev/coincap-mcp) - Real-time cryptocurrency market data, no API key. `TS` `local`
+- [Edge Signals](https://signals.edge.report) - Live gas, token risk and verdicts, wallet balances, prices, and market signals for agents, paid per call in USDC on Base via x402. `TS` `remote`
 
 ## Design and creative
 
