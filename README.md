@@ -386,6 +386,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [shadcn/ui](https://github.com/heilgar/shadcn-ui-mcp-server) - Browse and install shadcn/ui components. `TS` `local`
 - [SlideSpeak](https://github.com/SlideSpeak/slidespeak-mcp) - Create presentations and PowerPoint decks with AI. `Py` `local`
 - [Vidmoat](https://developer.vidmoat.com/developer/docs/mcp) - Edit video on a real multi-track timeline and render MP4s from Codex; test keys are free, live keys need the $49 a month Studio plan. `remote` `official`
+- [MartLLM](https://github.com/AL-Global-Org/martllm) - Price a chat, image, video, music or speech generation before running it, then run under that quoted maximum. `C#` `remote` `official`
 
 ## AI, data and analytics
 
