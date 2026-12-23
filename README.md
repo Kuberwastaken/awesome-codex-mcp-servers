@@ -374,6 +374,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Equibles](https://equibles.com/docs/mcp) - Company filings, fundamentals, earnings call transcripts, institutional holdings, insider trades, and options data; free tier of 100 requests a day with paid plans for more. `C#` `remote` `official`
 - [Alpaca](https://github.com/cesarvarela/alpaca-mcp) - Trade stocks and crypto through Alpaca APIs. `Py` `local`
 - [CoinCap](https://github.com/QuantGeekDev/coincap-mcp) - Real-time cryptocurrency market data, no API key. `TS` `local`
+- [Pathmint](https://pathmint.edge.report) - Checks an x402 endpoint and its seller before an agent pays, including whether it is live, whether the price matches its listing, and its payment history. `TS` `remote`
 
 ## Design and creative
 
