@@ -286,6 +286,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Cloudinary](https://github.com/cloudinary/mcp-servers) - Upload, transform, analyze, and organize media assets. `TS` `local/remote` `official`
 - [llm-context](https://github.com/cyberchitta/llm-context.py) - Share code and file context with LLMs via MCP or clipboard. `Py` `local`
 - [500Toolbox](https://www.500toolbox.com/api/mcp) - Convert, compress and process PDF and image files with 30 hosted file tools; free tier of 100 calls a month plus 200 welcome calls, then pay per call. `remote` `official`
+- [ALL AI FORMS](https://allaiforms.com/developers/) - Search 36,000+ fillable business, legal, HR, and compliance form templates and generate finished documents through a hosted Streamable HTTP endpoint (`https://allaiforms.com/mcp`). `remote` `official`
 
 ## Cloud, infrastructure and devops
 
