@@ -260,7 +260,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) - Persistent knowledge-graph memory across sessions. `TS` `local` `reference`
 - [Basic Memory](https://github.com/basicmachines-co/basic-memory) - Local-first Markdown knowledge base with persistent semantic memory. `Py` `local`
 - [mem0](https://github.com/coleam00/mcp-mem0) - Persistent long-term agent memory backed by mem0. `Py` `local`
-- [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) - Cloud memory that carries project conventions and lessons between Codex, Claude Code, Cursor and other agents through a local MCP server; memories are stored in their hosted service, free trial with 500 memories, Pro USD 15 a month. `TS` `local`
+- [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) - Cloud memory that reads the local session transcripts of the agents you connect, uploads them to their hosted service and distils them into memories shared across Codex, Claude Code, Cursor and others; stored server-readable with no end-to-end encryption, free trial with 500 memories, Pro USD 15 a month. `TS` `local`
 - [Memento](https://github.com/gannonh/memento-mcp) - Neo4j-backed knowledge-graph memory with temporal awareness. `TS` `local`
 - [Reference](https://github.com/Kuberwastaken/reference) - Search and recall past sessions and memory across Claude, Codex, and other AI tools. `Py` `local`
 - [Qdrant](https://github.com/qdrant/mcp-server-qdrant) - Store and retrieve semantic memories in the Qdrant vector engine. `Py` `local/remote` `official`
@@ -288,7 +288,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Cloudinary](https://github.com/cloudinary/mcp-servers) - Upload, transform, analyze, and organize media assets. `TS` `local/remote` `official`
 - [llm-context](https://github.com/cyberchitta/llm-context.py) - Share code and file context with LLMs via MCP or clipboard. `Py` `local`
 - [500Toolbox](https://www.500toolbox.com/api/mcp) - Convert, compress and process PDF and image files with 30 hosted file tools; free tier of 100 calls a month plus 200 welcome calls, then pay per call. `remote` `official`
-- [ALL AI FORMS](https://allaiforms.com/developers/) - Search a free read-only catalog of business, legal, HR and compliance form listings with links to the official sources; some official forms offer a USD 4.99 fill from your answers, and it files nothing. `remote` `official`
+- [ALL AI FORMS](https://allaiforms.com/developers/) - Search a free read-only catalog of business, legal, HR and compliance form listings with links to the official sources; it does not fill or file anything, and paid forms and templates are sold on their site. `remote` `official`
 
 ## Cloud, infrastructure and devops
 
