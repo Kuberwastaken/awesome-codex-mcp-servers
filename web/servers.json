@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 219,
+  "count": 223,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -704,6 +704,16 @@
       "source": "official"
     },
     {
+      "id": "ai-fusion-one",
+      "name": "AI Fusion One",
+      "url": "https://theaiworldnetwork.com/",
+      "description": "Pay-per-call lookups across 366 tools for company filings, email and website checks, currency conversion and library holdings, each answer carrying its sources and limits; 3 free calls a day, then card packs from USD 10 or USDC on Base.",
+      "category": "Web search and scraping",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
       "id": "postgresql-pro",
       "name": "PostgreSQL Pro",
       "url": "https://github.com/crystaldba/postgres-mcp",
@@ -959,6 +969,18 @@
       "category": "Knowledge and memory",
       "languages": [
         "Py"
+      ],
+      "runs": "local",
+      "source": "community"
+    },
+    {
+      "id": "memory-cloud",
+      "name": "Memory Cloud",
+      "url": "https://github.com/DomiAi2026/memory-cloud",
+      "description": "Cloud memory that carries project conventions and lessons between Codex, Claude Code, Cursor and other agents through a local MCP server; memories are stored in their hosted service, free trial with 500 memories, Pro USD 15 a month.",
+      "category": "Knowledge and memory",
+      "languages": [
+        "TS"
       ],
       "runs": "local",
       "source": "community"
@@ -1242,6 +1264,16 @@
       "name": "500Toolbox",
       "url": "https://www.500toolbox.com/api/mcp",
       "description": "Convert, compress and process PDF and image files with 30 hosted file tools; free tier of 100 calls a month plus 200 welcome calls, then pay per call.",
+      "category": "Files and document handling",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
+      "id": "all-ai-forms",
+      "name": "ALL AI FORMS",
+      "url": "https://allaiforms.com/developers/",
+      "description": "Search a free read-only catalog of business, legal, HR and compliance form listings with links to the official sources; some official forms offer a USD 4.99 fill from your answers, and it files nothing.",
       "category": "Files and document handling",
       "languages": [],
       "runs": "remote",
@@ -2070,6 +2102,16 @@
       ],
       "runs": "local",
       "source": "community"
+    },
+    {
+      "id": "all-ai-data-api",
+      "name": "All AI Data API",
+      "url": "https://allaiforms.com/api-tools/",
+      "description": "Make invoice, quote and job-hazard PDFs, fill PDF forms, merge or split PDFs, turn CSV into Excel and run small-business calculators; 3 free trial calls a day, then one-time prepaid credits from USD 0.99, and free-trial output carries a PREVIEW banner.",
+      "category": "Finance and payments",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
     },
     {
       "id": "figma-dev-mode",
