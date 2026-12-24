@@ -375,6 +375,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Equibles](https://equibles.com/docs/mcp) - Company filings, fundamentals, earnings call transcripts, institutional holdings, insider trades, and options data; free tier of 100 requests a day with paid plans for more. `C#` `remote` `official`
 - [Alpaca](https://github.com/cesarvarela/alpaca-mcp) - Trade stocks and crypto through Alpaca APIs. `Py` `local`
 - [CoinCap](https://github.com/QuantGeekDev/coincap-mcp) - Real-time cryptocurrency market data, no API key. `TS` `local`
+- [All AI Data API](https://allai-api.allaihq.workers.dev) - Generate PDF and Word documents, invoices, quotes, and SEPA/NACHA payment files and run small-business calculators via hosted Streamable HTTP (`https://allai-api.allaihq.workers.dev/mcp`); 3 free trial calls a day, then prepaid credits or x402 USDC on Base. `remote` `official`
 
 ## Design and creative
 
