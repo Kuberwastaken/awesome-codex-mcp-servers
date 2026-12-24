@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 223,
+  "count": 222,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -707,7 +707,7 @@
       "id": "ai-fusion-one",
       "name": "AI Fusion One",
       "url": "https://theaiworldnetwork.com/",
-      "description": "Pay-per-call lookups across 366 tools for company filings, email and website checks, currency conversion and library holdings, each answer carrying its sources and limits; 3 free calls a day, then card packs from USD 10 or USDC on Base.",
+      "description": "Pay-per-call lookups across 366 tools for company filings, email and website checks, currency conversion and library holdings, each answer carrying its sources and limits; 3 free calls a day, then paid per call in USDC on Base mainnet under its terms.",
       "category": "Web search and scraping",
       "languages": [],
       "runs": "remote",
@@ -969,18 +969,6 @@
       "category": "Knowledge and memory",
       "languages": [
         "Py"
-      ],
-      "runs": "local",
-      "source": "community"
-    },
-    {
-      "id": "memory-cloud",
-      "name": "Memory Cloud",
-      "url": "https://github.com/DomiAi2026/memory-cloud",
-      "description": "Cloud memory that reads the local session transcripts of the agents you connect, uploads them to their hosted service and distils them into memories shared across Codex, Claude Code, Cursor and others; stored server-readable with no end-to-end encryption, free trial with 500 memories, Pro USD 15 a month.",
-      "category": "Knowledge and memory",
-      "languages": [
-        "TS"
       ],
       "runs": "local",
       "source": "community"

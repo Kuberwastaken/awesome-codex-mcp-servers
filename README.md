@@ -231,7 +231,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Bright Data](https://github.com/brightdata/brightdata-mcp) - Web unlocker, SERP, and scraping toolkit. `JS` `local/remote` `official`
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - Open-source, LLM-friendly crawler with a built-in MCP endpoint. `Py` `local`
 - [Oxylabs](https://github.com/oxylabs/oxylabs-mcp) - Scraping API with dynamic rendering and geo-targeting. `Py` `local/remote` `official`
-- [AI Fusion One](https://theaiworldnetwork.com/) - Pay-per-call lookups across 366 tools for company filings, email and website checks, currency conversion and library holdings, each answer carrying its sources and limits; 3 free calls a day, then card packs from USD 10 or USDC on Base. `remote` `official`
+- [AI Fusion One](https://theaiworldnetwork.com/) - Pay-per-call lookups across 366 tools for company filings, email and website checks, currency conversion and library holdings, each answer carrying its sources and limits; 3 free calls a day, then paid per call in USDC on Base mainnet under its terms. `remote` `official`
 
 ## Databases and data warehouses
 
@@ -260,7 +260,6 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) - Persistent knowledge-graph memory across sessions. `TS` `local` `reference`
 - [Basic Memory](https://github.com/basicmachines-co/basic-memory) - Local-first Markdown knowledge base with persistent semantic memory. `Py` `local`
 - [mem0](https://github.com/coleam00/mcp-mem0) - Persistent long-term agent memory backed by mem0. `Py` `local`
-- [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) - Cloud memory that reads the local session transcripts of the agents you connect, uploads them to their hosted service and distils them into memories shared across Codex, Claude Code, Cursor and others; stored server-readable with no end-to-end encryption, free trial with 500 memories, Pro USD 15 a month. `TS` `local`
 - [Memento](https://github.com/gannonh/memento-mcp) - Neo4j-backed knowledge-graph memory with temporal awareness. `TS` `local`
 - [Reference](https://github.com/Kuberwastaken/reference) - Search and recall past sessions and memory across Claude, Codex, and other AI tools. `Py` `local`
 - [Qdrant](https://github.com/qdrant/mcp-server-qdrant) - Store and retrieve semantic memories in the Qdrant vector engine. `Py` `local/remote` `official`
