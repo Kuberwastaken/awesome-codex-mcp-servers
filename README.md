@@ -259,6 +259,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) - Persistent knowledge-graph memory across sessions. `TS` `local` `reference`
 - [Basic Memory](https://github.com/basicmachines-co/basic-memory) - Local-first Markdown knowledge base with persistent semantic memory. `Py` `local`
 - [mem0](https://github.com/coleam00/mcp-mem0) - Persistent long-term agent memory backed by mem0. `Py` `local`
+- [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) - Cloud memory shared across Codex, Claude Code, Cursor and other AI Agents. `TS` `local`
 - [Memento](https://github.com/gannonh/memento-mcp) - Neo4j-backed knowledge-graph memory with temporal awareness. `TS` `local`
 - [Reference](https://github.com/Kuberwastaken/reference) - Search and recall past sessions and memory across Claude, Codex, and other AI tools. `Py` `local`
 - [Qdrant](https://github.com/qdrant/mcp-server-qdrant) - Store and retrieve semantic memories in the Qdrant vector engine. `Py` `local/remote` `official`
