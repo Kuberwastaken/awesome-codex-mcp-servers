@@ -430,6 +430,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [BioMCP](https://github.com/genomoncology/biomcp) - Biomedical research across PubMed and ClinicalTrials.gov. `Py` `local`
 - [PapersWithCode](https://github.com/hbg/mcp-paperswithcode) - Search research papers, conferences, and associated codebases. `Py` `local`
 - [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search foods, nutrition facts, and barcodes. `TS` `local`
+- [cae-lanes](https://github.com/Amano-Tooko/cae-lanes) - Generate finite element study commands and check mesh convergence from solver output. `Py` `local`
 - [gget](https://github.com/longevity-genie/gget-mcp) - Bioinformatics and genomics toolkit wrapping the gget library. `Py` `local`
 
 ## Everything else
