@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 222,
+  "count": 225,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -402,6 +402,18 @@
       "languages": [],
       "runs": "remote",
       "source": "official"
+    },
+    {
+      "id": "dsh-quest",
+      "name": "dsh-quest",
+      "url": "https://github.com/Amano-Tooko/dsh-quest",
+      "description": "Run local tasks in the background and check their outputs against explicit acceptance criteria.",
+      "category": "Developer tools and version control",
+      "languages": [
+        "JS"
+      ],
+      "runs": "local",
+      "source": "community"
     },
     {
       "id": "oh-my-android",
@@ -2056,6 +2068,16 @@
       "source": "community"
     },
     {
+      "id": "mooncatcher-wire",
+      "name": "Mooncatcher Wire",
+      "url": "https://www.mooncatcherwire.com/agents/",
+      "description": "Free crypto news wire ranked by market impact, with search, topic pages, a daily AI digest, and beta Bitcoin signals that give direction and confidence only.",
+      "category": "Finance and payments",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
       "id": "equibles",
       "name": "Equibles",
       "url": "https://equibles.com/docs/mcp",
@@ -2543,6 +2565,18 @@
       "category": "Science and research",
       "languages": [
         "TS"
+      ],
+      "runs": "local",
+      "source": "community"
+    },
+    {
+      "id": "cae-lanes",
+      "name": "cae-lanes",
+      "url": "https://github.com/Amano-Tooko/cae-lanes",
+      "description": "Generate finite element study commands and check mesh convergence from solver output.",
+      "category": "Science and research",
+      "languages": [
+        "Py"
       ],
       "runs": "local",
       "source": "community"
