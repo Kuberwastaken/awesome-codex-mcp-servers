@@ -324,6 +324,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Semgrep](https://github.com/semgrep/mcp) - Scan code for security vulnerabilities with Semgrep. `Py` `local/remote` `official`
 - [OSV](https://github.com/StacklokLabs/osv-mcp) - Query the Open Source Vulnerabilities database. `Go` `local`
 - [Snyk](https://github.com/sammcj/mcp-snyk) - Scan repositories and projects via the Snyk CLI. `TS` `local`
+- [Clayton Cybersecurity](https://github.com/claytoncybersecurity/claytoncyber-mcp) - Run deterministic DevSecOps, SecOps, AI-safety, and passive OSINT security audits via hosted Streamable HTTP endpoints. `TS` `remote` `official`
 - [Burp Suite](https://github.com/PortSwigger/mcp-server) - Integrate Burp Suite for web security testing. `Py` `local` `official`
 - [HashiCorp Vault](https://github.com/hashicorp/vault-mcp-server) - Manage secrets and policies in HashiCorp Vault. `Go` `local` `official`
 - [Auth0](https://github.com/auth0/auth0-mcp-server) - Manage Auth0 tenants with natural language. `TS` `local` `official`
