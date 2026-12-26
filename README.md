@@ -324,7 +324,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Semgrep](https://github.com/semgrep/mcp) - Scan code for security vulnerabilities with Semgrep. `Py` `local/remote` `official`
 - [OSV](https://github.com/StacklokLabs/osv-mcp) - Query the Open Source Vulnerabilities database. `Go` `local`
 - [Snyk](https://github.com/sammcj/mcp-snyk) - Scan repositories and projects via the Snyk CLI. `TS` `local`
-- [Clayton Cybersecurity](https://github.com/claytoncybersecurity/claytoncyber-mcp) - Run deterministic DevSecOps, SecOps, AI-safety, and passive OSINT security audits via hosted Streamable HTTP endpoints. `TS` `remote` `official`
+- [Clayton Cybersecurity](https://claytoncyber.com/mcp) - Zero-auth, read-only security and privacy diagnostics over Streamable HTTP: 116 tools for email, DNS, TLS, cloud and Kubernetes posture checks, CISA KEV lookups, passive OSINT, and data-broker opt-out kits that draft letters without sending them. `remote` `official`
 - [Burp Suite](https://github.com/PortSwigger/mcp-server) - Integrate Burp Suite for web security testing. `Py` `local` `official`
 - [HashiCorp Vault](https://github.com/hashicorp/vault-mcp-server) - Manage secrets and policies in HashiCorp Vault. `Go` `local` `official`
 - [Auth0](https://github.com/auth0/auth0-mcp-server) - Manage Auth0 tenants with natural language. `TS` `local` `official`
@@ -421,7 +421,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [ElevenLabs](https://github.com/elevenlabs/elevenlabs-mcp) - Text-to-speech, voice cloning, and audio processing. `Py` `local/remote` `official`
 - [YouTube](https://github.com/anaisbetts/mcp-youtube) - Download YouTube subtitles and transcripts for analysis. `TS` `local`
 - [Spotify](https://github.com/varunneal/spotify-mcp) - Control playback and manage tracks, albums, and playlists. `Py` `local`
-- [Bump Tools](https://github.com/BumpIntoPresent/bump-tools-mcp) - Run 36 non-AI audio mastering, LUFS, cover art, stem prep, royalty audit, mix QC, DJ/stage rig, tuner, MIDI, and hardware DSP tools from tools.bump.fm over Streamable HTTP with a Bump.fm Artist Account. `remote` `official`
+- [Bump Tools](https://tools.bump.fm/mcp) - Run 36 deterministic audio tools for mastering, LUFS measurement, cover art, stem prep, royalty audits, mix QC, tuners and MIDI over Streamable HTTP; free with a Bump.fm artist profile, which supplies the key. `remote` `official`
 - [VideoDB](https://github.com/video-db/agent-toolkit) - Edit video, run semantic search, and transcribe. `Py` `local/remote` `official`
 - [Godot](https://github.com/Coding-Solo/godot-mcp) - Launch, run, and debug the Godot game engine. `TS` `local`
 - [Unity](https://github.com/CoderGamester/mcp-unity) - Control and interact with the Unity editor. `C#` `local`
@@ -444,7 +444,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Home Assistant](https://github.com/voska/hass-mcp) - Control smart-home devices through Home Assistant. `Py` `local`
 - [Coreflux MQTT](https://github.com/CorefluxCommunity/Coreflux-MQTT-MCP-Server) - MQTT automation hub for interacting with IoT devices. `C#` `local`
 - [Congress](https://github.com/amurshak/congressMCP) - Query US legislative data from Congress.gov. `Py` `local`
-- [Leadsets](https://github.com/leadsets/leadsets-mcp) - Search and enrich B2B people and companies, verify work emails, and read public company and careers pages through the hosted Leadsets MCP server; needs a Leadsets API key, with a free plan and paid plans from USD 29 a month. `remote` `official`
+- [Leadsets](https://www.leadsets.ai/docs/mcp) - Search and enrich B2B people and companies, verify work emails and read public company and careers pages through a hosted server that needs a Leadsets API key; free tier of 1,000 enrichments and 100 search records, Solo USD 29 a month. `remote` `official`
 - [eSignatures](https://github.com/esignaturescom/mcp-server-esignatures) - Draft, review, and send contracts and templates. `Py` `local` `official`
 - [ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server) - Look up product pricing by barcode, ASIN, or URL. `TS` `local` `official`
 
