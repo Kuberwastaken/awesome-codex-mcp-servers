@@ -420,6 +420,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [ElevenLabs](https://github.com/elevenlabs/elevenlabs-mcp) - Text-to-speech, voice cloning, and audio processing. `Py` `local/remote` `official`
 - [YouTube](https://github.com/anaisbetts/mcp-youtube) - Download YouTube subtitles and transcripts for analysis. `TS` `local`
 - [Spotify](https://github.com/varunneal/spotify-mcp) - Control playback and manage tracks, albums, and playlists. `Py` `local`
+- [Bump Tools](https://github.com/BumpIntoPresent/bump-tools-mcp) - Run 36 non-AI audio mastering, LUFS, cover art, stem prep, royalty audit, mix QC, DJ/stage rig, tuner, MIDI, and hardware DSP tools from tools.bump.fm over Streamable HTTP with a Bump.fm Artist Account. `remote` `official`
 - [VideoDB](https://github.com/video-db/agent-toolkit) - Edit video, run semantic search, and transcribe. `Py` `local/remote` `official`
 - [Godot](https://github.com/Coding-Solo/godot-mcp) - Launch, run, and debug the Godot game engine. `TS` `local`
 - [Unity](https://github.com/CoderGamester/mcp-unity) - Control and interact with the Unity editor. `C#` `local`
