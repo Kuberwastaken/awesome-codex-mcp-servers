@@ -435,6 +435,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search foods, nutrition facts, and barcodes. `TS` `local`
 - [cae-lanes](https://github.com/Amano-Tooko/cae-lanes) - Generate finite element study commands and check mesh convergence from solver output. `Py` `local`
 - [gget](https://github.com/longevity-genie/gget-mcp) - Bioinformatics and genomics toolkit wrapping the gget library. `Py` `local`
+- [IPtorch](https://iptorch.com/free-patent-search-connector) - Free public remote Streamable HTTP MCP server for US (1976+) and EP (Dec 1978+) mechanical patent prior-art search, full-text inspection, and patent family lookup. `Py` `remote` `official`
 
 ## Everything else
 
