@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 228,
+  "count": 227,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -1258,16 +1258,6 @@
       ],
       "runs": "local",
       "source": "community"
-    },
-    {
-      "id": "500toolbox",
-      "name": "500Toolbox",
-      "url": "https://www.500toolbox.com/api/mcp",
-      "description": "Convert, compress and process PDF and image files with 30 hosted file tools; free tier of 100 calls a month plus 200 welcome calls, then pay per call.",
-      "category": "Files and document handling",
-      "languages": [],
-      "runs": "remote",
-      "source": "official"
     },
     {
       "id": "all-ai-forms",

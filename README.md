@@ -287,7 +287,6 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Unstructured](https://github.com/Unstructured-IO/UNS-MCP) - Build document parsing and ingestion workflows. `Py` `local/remote` `official`
 - [Cloudinary](https://github.com/cloudinary/mcp-servers) - Upload, transform, analyze, and organize media assets. `TS` `local/remote` `official`
 - [llm-context](https://github.com/cyberchitta/llm-context.py) - Share code and file context with LLMs via MCP or clipboard. `Py` `local`
-- [500Toolbox](https://www.500toolbox.com/api/mcp) - Convert, compress and process PDF and image files with 30 hosted file tools; free tier of 100 calls a month plus 200 welcome calls, then pay per call. `remote` `official`
 - [ALL AI FORMS](https://allaiforms.com/developers/) - Search a free read-only catalog of business, legal, HR and compliance form listings with links to the official sources; it does not fill or file anything, and paid forms and templates are sold on their site. `remote` `official`
 
 ## Cloud, infrastructure and devops
