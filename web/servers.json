@@ -2127,7 +2127,7 @@
       "id": "ai-k-stock-data",
       "name": "AI K-Stock Data",
       "url": "https://github.com/na77tech-creator/aikstockdata",
-      "description": "Korean stock closing prices, DART filing receipt times, post-filing price paths, and earnings for KOSPI, KOSDAQ and KONEX companies.",
+      "description": "Query T+1 settled closing prices, price history, DART regulatory filings with receipt timestamps, and disclosure-type price-impact statistics for 2,774 Korean listed companies, with no sign-up or API key and free for non-commercial use with attribution.",
       "category": "Finance and payments",
       "languages": [
         "JS"
