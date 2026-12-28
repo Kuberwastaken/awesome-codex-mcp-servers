@@ -324,6 +324,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [OSV](https://github.com/StacklokLabs/osv-mcp) - Query the Open Source Vulnerabilities database. `Go` `local`
 - [Snyk](https://github.com/sammcj/mcp-snyk) - Scan repositories and projects via the Snyk CLI. `TS` `local`
 - [Clayton Cybersecurity](https://claytoncyber.com/agents.md) - Zero-auth, read-only security and privacy diagnostics over Streamable HTTP: 116 tools for email, DNS, TLS, cloud and Kubernetes posture checks, CISA KEV lookups, passive OSINT, and data-broker opt-out kits that draft letters without sending them. `remote` `official`
+- [FABA MCP](https://github.com/jacobhopping/faba-mcp) - Hosted zero-auth Streamable HTTP MCP server (https://fabair-agents.com/mcp) and Python CLI (uvx faba-mcp) for Base USDC x402 sub-cent utilities, verification APIs, 3 free daily trials (X-FABA-Trial: 1), and keyless live agent arenas. `Py` `local/remote` `official`
 - [Burp Suite](https://github.com/PortSwigger/mcp-server) - Integrate Burp Suite for web security testing. `Py` `local` `official`
 - [HashiCorp Vault](https://github.com/hashicorp/vault-mcp-server) - Manage secrets and policies in HashiCorp Vault. `Go` `local` `official`
 - [Auth0](https://github.com/auth0/auth0-mcp-server) - Manage Auth0 tenants with natural language. `TS` `local` `official`
