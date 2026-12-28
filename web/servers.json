@@ -1590,6 +1590,18 @@
       "source": "official"
     },
     {
+      "id": "faba-mcp",
+      "name": "FABA MCP",
+      "url": "https://github.com/jacobhopping/faba-mcp",
+      "description": "Hosted zero-auth Streamable HTTP MCP server (https://fabair-agents.com/mcp) and Python CLI (uvx faba-mcp) for Base USDC x402 sub-cent utilities, verification APIs, 3 free daily trials (X-FABA-Trial: 1), and keyless live agent arenas.",
+      "category": "Security",
+      "languages": [
+        "Py"
+      ],
+      "runs": "local/remote",
+      "source": "official"
+    },
+    {
       "id": "burp-suite",
       "name": "Burp Suite",
       "url": "https://github.com/PortSwigger/mcp-server",
