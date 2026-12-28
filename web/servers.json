@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 227,
+  "count": 228,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -2085,6 +2085,18 @@
       "category": "Finance and payments",
       "languages": [
         "C#"
+      ],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
+      "id": "ai-k-stock-data",
+      "name": "AI K-Stock Data",
+      "url": "https://github.com/na77tech-creator/aikstockdata",
+      "description": "Korean stock closing prices, DART filing receipt times, post-filing price paths, and earnings for KOSPI, KOSDAQ and KONEX companies.",
+      "category": "Finance and payments",
+      "languages": [
+        "JS"
       ],
       "runs": "remote",
       "source": "official"
