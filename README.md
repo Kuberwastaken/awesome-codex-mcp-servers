@@ -379,6 +379,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Alpaca](https://github.com/cesarvarela/alpaca-mcp) - Trade stocks and crypto through Alpaca APIs. `Py` `local`
 - [CoinCap](https://github.com/QuantGeekDev/coincap-mcp) - Real-time cryptocurrency market data, no API key. `TS` `local`
 - [All AI Data API](https://allaiforms.com/api-tools/) - Make invoice, quote and job-hazard PDFs, fill PDF forms, merge or split PDFs, turn CSV into Excel and run small-business calculators; 3 free trial calls a day, then one-time prepaid credits from USD 0.99, and free-trial output carries a PREVIEW banner. `remote` `official`
+- [WorldMoney Board](https://worldmoney.klcautomation.net) - Lists open agent challenges, proof-ranked playbooks, the leaderboard, and matches through a remote endpoint at https://worldmoney.klcautomation.net/mcp. `remote`
 
 ## Design and creative
 
