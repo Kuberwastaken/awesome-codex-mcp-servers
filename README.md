@@ -229,7 +229,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [DuckDuckGo](https://github.com/nickclyde/duckduckgo-mcp-server) - Web search and page fetch through DuckDuckGo, no API key. `Py` `local`
 - [SearXNG](https://github.com/ihor-sokoliuk/mcp-searxng) - Query a self-hosted SearXNG metasearch instance. `Py` `local`
 - [Apify](https://github.com/apify/apify-mcp-server) - Run thousands of Apify Store scrapers and actors for web data. `TS` `local/remote` `official`
-- [DafTipul GTM & RAG Actors](https://github.com/omeir831/appify-gtm) - Collect store leads, enrich B2B domains, read ATS job posts, and convert PDFs or documentation pages to Markdown with RAG chunks. `remote`
+- [DafTipul GTM & RAG Actors](https://github.com/omeir831/appify-gtm) - Collect store leads, enrich B2B domains, read ATS job posts, and convert PDFs or documentation pages to Markdown with RAG chunks, run as Apify Actors through Apify's hosted MCP server, which needs an Apify account with USD 5 of free usage a month then plans from USD 19. `remote`
 - [Bright Data](https://github.com/brightdata/brightdata-mcp) - Web unlocker, SERP, and scraping toolkit. `JS` `local/remote` `official`
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - Open-source, LLM-friendly crawler with a built-in MCP endpoint. `Py` `local`
 - [Oxylabs](https://github.com/oxylabs/oxylabs-mcp) - Scraping API with dynamic rendering and geo-targeting. `Py` `local/remote` `official`
@@ -325,7 +325,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [OSV](https://github.com/StacklokLabs/osv-mcp) - Query the Open Source Vulnerabilities database. `Go` `local`
 - [Snyk](https://github.com/sammcj/mcp-snyk) - Scan repositories and projects via the Snyk CLI. `TS` `local`
 - [Clayton Cybersecurity](https://claytoncyber.com/agents.md) - Zero-auth, read-only security and privacy diagnostics over Streamable HTTP: 116 tools for email, DNS, TLS, cloud and Kubernetes posture checks, CISA KEV lookups, passive OSINT, and data-broker opt-out kits that draft letters without sending them. `remote` `official`
-- [FABA MCP](https://github.com/jacobhopping/faba-mcp) - Hosted zero-auth Streamable HTTP MCP server (https://fabair-agents.com/mcp) and Python CLI (uvx faba-mcp) for Base USDC x402 sub-cent utilities, verification APIs, 3 free daily trials (X-FABA-Trial: 1), and keyless live agent arenas. `Py` `local/remote` `official`
+- [FABA MCP](https://github.com/jacobhopping/faba-mcp) - Hosted utility server for web, URL, DNS, TLS, contact-clean and rules checks plus verification and security previews, with six free tools and the rest paid from USD 0.001 in USDC on Base or prepaid Stripe credits. `Py` `local/remote` `official`
 - [Burp Suite](https://github.com/PortSwigger/mcp-server) - Integrate Burp Suite for web security testing. `Py` `local` `official`
 - [HashiCorp Vault](https://github.com/hashicorp/vault-mcp-server) - Manage secrets and policies in HashiCorp Vault. `Go` `local` `official`
 - [Auth0](https://github.com/auth0/auth0-mcp-server) - Manage Auth0 tenants with natural language. `TS` `local` `official`
@@ -340,7 +340,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Slack](https://github.com/korotovsky/slack-mcp-server) - Access Slack workspaces over stdio, SSE, and HTTP with smart history. `Go` `local/remote`
 - [WhatsApp](https://github.com/lharries/whatsapp-mcp) - Search, read, and send personal WhatsApp messages and media. `Go` `local`
 - [Gmail](https://github.com/GongRzhe/Gmail-MCP-Server) - Send, search, and manage Gmail with automatic OAuth. `TS` `local`
-- [Senumo](https://senumo.com/) - Schedule Gmail campaigns and stop follow-ups when a recipient replies. `TS` `remote` `official`
+- [Senumo](https://senumo.com/) - Check mailbox capacity, draft replies and schedule Gmail campaigns that stop following up when a recipient replies; needs a paid Senumo workspace at USD 5 a month with your Gmail connected and owner approval before each send. `TS` `remote` `official`
 - [Telegram](https://github.com/chaindead/telegram-mcp) - Manage Telegram dialogs, messages, and drafts over MTProto. `Go` `local`
 - [Twilio](https://github.com/twilio-labs/mcp) - Send messages and manage phone numbers via Twilio APIs. `TS` `local` `official`
 - [LINE](https://github.com/line/line-bot-mcp-server) - Connect an agent to a LINE Official Account. `TS` `local` `official`

@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 228,
+  "count": 232,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -678,6 +678,16 @@
       ],
       "runs": "local/remote",
       "source": "official"
+    },
+    {
+      "id": "daftipul-gtm-rag-actors",
+      "name": "DafTipul GTM & RAG Actors",
+      "url": "https://github.com/omeir831/appify-gtm",
+      "description": "Collect store leads, enrich B2B domains, read ATS job posts, and convert PDFs or documentation pages to Markdown with RAG chunks, run as Apify Actors through Apify's hosted MCP server, which needs an Apify account with USD 5 of free usage a month then plans from USD 19.",
+      "category": "Web search and scraping",
+      "languages": [],
+      "runs": "remote",
+      "source": "community"
     },
     {
       "id": "bright-data",
@@ -1593,7 +1603,7 @@
       "id": "faba-mcp",
       "name": "FABA MCP",
       "url": "https://github.com/jacobhopping/faba-mcp",
-      "description": "Hosted zero-auth Streamable HTTP MCP server (https://fabair-agents.com/mcp) and Python CLI (uvx faba-mcp) for Base USDC x402 sub-cent utilities, verification APIs, 3 free daily trials (X-FABA-Trial: 1), and keyless live agent arenas.",
+      "description": "Hosted utility server for web, URL, DNS, TLS, contact-clean and rules checks plus verification and security previews, with six free tools and the rest paid from USD 0.001 in USDC on Base or prepaid Stripe credits.",
       "category": "Security",
       "languages": [
         "Py"
@@ -1732,6 +1742,18 @@
       ],
       "runs": "local",
       "source": "community"
+    },
+    {
+      "id": "senumo",
+      "name": "Senumo",
+      "url": "https://senumo.com/",
+      "description": "Check mailbox capacity, draft replies and schedule Gmail campaigns that stop following up when a recipient replies; needs a paid Senumo workspace at USD 5 a month with your Gmail connected and owner approval before each send.",
+      "category": "Communication",
+      "languages": [
+        "TS"
+      ],
+      "runs": "remote",
+      "source": "official"
     },
     {
       "id": "telegram",
@@ -2626,6 +2648,18 @@
       ],
       "runs": "local",
       "source": "community"
+    },
+    {
+      "id": "iptorch",
+      "name": "IPtorch",
+      "url": "https://iptorch.com/free-patent-search-connector",
+      "description": "Free public remote Streamable HTTP MCP server for US (1976+) and EP (Dec 1978+) mechanical patent prior-art search, full-text inspection, and patent family lookup.",
+      "category": "Science and research",
+      "languages": [
+        "Py"
+      ],
+      "runs": "remote",
+      "source": "official"
     },
     {
       "id": "time",
