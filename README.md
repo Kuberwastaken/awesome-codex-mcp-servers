@@ -338,6 +338,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Slack](https://github.com/korotovsky/slack-mcp-server) - Access Slack workspaces over stdio, SSE, and HTTP with smart history. `Go` `local/remote`
 - [WhatsApp](https://github.com/lharries/whatsapp-mcp) - Search, read, and send personal WhatsApp messages and media. `Go` `local`
 - [Gmail](https://github.com/GongRzhe/Gmail-MCP-Server) - Send, search, and manage Gmail with automatic OAuth. `TS` `local`
+- [Senumo](https://senumo.com/) - Schedule Gmail campaigns and stop follow-ups when a recipient replies. `TS` `remote` `official`
 - [Telegram](https://github.com/chaindead/telegram-mcp) - Manage Telegram dialogs, messages, and drafts over MTProto. `Go` `local`
 - [Twilio](https://github.com/twilio-labs/mcp) - Send messages and manage phone numbers via Twilio APIs. `TS` `local` `official`
 - [LINE](https://github.com/line/line-bot-mcp-server) - Connect an agent to a LINE Official Account. `TS` `local` `official`
