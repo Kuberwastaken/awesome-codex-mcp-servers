@@ -396,6 +396,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [SlideSpeak](https://github.com/SlideSpeak/slidespeak-mcp) - Create presentations and PowerPoint decks with AI. `Py` `local`
 - [Vidmoat](https://developer.vidmoat.com/developer/docs/mcp) - Edit video on a real multi-track timeline and render MP4s from Codex; test keys are free, live keys need the $49 a month Studio plan. `remote` `official`
 - [MartLLM](https://github.com/AL-Global-Org/martllm) - Generate images, video, music, and speech from one market of providers, with each call quoted first at a hard maximum; prepaid only, with credit from USD 5 and no free tier. `C#` `remote` `official`
+- [NENE Video](https://nene.video/can-claude-make-videos) - Generate AI motion graphics and programmatic 60fps videos via Streamable HTTP MCP. `remote` `official`
 
 ## AI, data and analytics
 
