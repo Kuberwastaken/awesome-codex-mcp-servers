@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 233,
+  "count": 237,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -1860,6 +1860,30 @@
       "source": "official"
     },
     {
+      "id": "seedtopic",
+      "name": "SeedTopic",
+      "url": "https://github.com/Pocketaigc/seedtopic-mcp",
+      "description": "Pre-check Reddit drafts against subreddit removal rules, with deletion-risk advisories and logged-out visibility checks, as a zero-dependency Python server with an offline demo.",
+      "category": "Communication",
+      "languages": [
+        "Py"
+      ],
+      "runs": "local",
+      "source": "official"
+    },
+    {
+      "id": "usps-mail-mcp",
+      "name": "USPS Mail MCP",
+      "url": "https://github.com/FlicLabs/usps-mail-mcp",
+      "description": "Get free USPS quotes and PDF proofs, then mail First-Class letters, handwritten letters, Certified Mail, postcards and EDDM drops by paying with Stripe or USDC on Base.",
+      "category": "Communication",
+      "languages": [
+        "JS"
+      ],
+      "runs": "remote",
+      "source": "community"
+    },
+    {
       "id": "notion",
       "name": "Notion",
       "url": "https://github.com/makenotion/notion-mcp-server",
@@ -2286,6 +2310,16 @@
       "source": "official"
     },
     {
+      "id": "nene-video",
+      "name": "NENE Video",
+      "url": "https://nene.video/can-claude-make-videos",
+      "description": "Turn briefs, URLs or UI screenshots into 60fps MP4 motion graphics and storyboards, with a free 720p draft and credits from USD 9.90 for 150.",
+      "category": "Design and creative",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
       "id": "sequential-thinking",
       "name": "Sequential Thinking",
       "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
@@ -2614,6 +2648,18 @@
       "source": "community"
     },
     {
+      "id": "folklore-clinical-variant-interpretation-mcp",
+      "name": "Folklore Clinical Variant Interpretation MCP",
+      "url": "https://github.com/helena-bioinformatics/folklore-mcp",
+      "description": "Query ACMG/AMP germline variant classification, gene profiles, disease associations and literature through 11 public tools with no account; case analysis needs a Folklore API key and credits.",
+      "category": "Science and research",
+      "languages": [
+        "Py"
+      ],
+      "runs": "remote",
+      "source": "community"
+    },
+    {
       "id": "opennutrition",
       "name": "OpenNutrition",
       "url": "https://github.com/deadletterq/mcp-opennutrition",
@@ -2725,7 +2771,7 @@
       "id": "airscale",
       "name": "Airscale",
       "url": "https://docs.airscale.io/mcp/airscale-mcp-server",
-      "description": "Search and enrich B2B companies and people, find verified work emails and phone numbers through waterfall enrichment across 30+ data providers, and run AI lead research; 14-day free trial, then paid plans from USD 49 a month.",
+      "description": "Search and enrich B2B companies and people, find verified work emails and phone numbers through waterfall enrichment across 30+ data providers, and run AI lead research; paid plans from USD 49 a month for 4,000 credits.",
       "category": "Everything else",
       "languages": [],
       "runs": "remote",

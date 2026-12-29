@@ -350,6 +350,8 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Bluesky](https://github.com/laulauland/bluesky-context-server) - Query and search Bluesky feeds and posts over the AT Protocol. `TS` `local`
 - [Intercom](https://github.com/intercom/intercom-mcp-server) - Search Intercom conversations and contacts; needs an Intercom seat from USD 29 a seat a month. `TS` `remote` `official`
 - [Peeve](https://docs.peeve.ai/mcp/overview) - Work in Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom, to read the inbox, reply to customers, hand off, and decide Stripe refunds; MCP access is included on paid plans from USD 40 a month and the 14-day trial. `remote` `official`
+- [SeedTopic](https://github.com/Pocketaigc/seedtopic-mcp) - Pre-check Reddit drafts against subreddit removal rules, with deletion-risk advisories and logged-out visibility checks, as a zero-dependency Python server with an offline demo. `Py` `local` `official`
+- [USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp) - Get free USPS quotes and PDF proofs, then mail First-Class letters, handwritten letters, Certified Mail, postcards and EDDM drops by paying with Stripe or USDC on Base. `JS` `remote`
 
 ## Productivity and project management
 
@@ -396,7 +398,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [SlideSpeak](https://github.com/SlideSpeak/slidespeak-mcp) - Create presentations and PowerPoint decks with AI. `Py` `local`
 - [Vidmoat](https://developer.vidmoat.com/developer/docs/mcp) - Edit video on a real multi-track timeline and render MP4s from Codex; test keys are free, live keys need the $49 a month Studio plan. `remote` `official`
 - [MartLLM](https://github.com/AL-Global-Org/martllm) - Generate images, video, music, and speech from one market of providers, with each call quoted first at a hard maximum; prepaid only, with credit from USD 5 and no free tier. `C#` `remote` `official`
-- [NENE Video](https://nene.video/can-claude-make-videos) - Generate AI motion graphics and programmatic 60fps videos via Streamable HTTP MCP. `remote` `official`
+- [NENE Video](https://nene.video/can-claude-make-videos) - Turn briefs, URLs or UI screenshots into 60fps MP4 motion graphics and storyboards, with a free 720p draft and credits from USD 9.90 for 150. `remote` `official`
 
 ## AI, data and analytics
 
@@ -437,7 +439,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [ArXiv](https://github.com/blazickjp/arxiv-mcp-server) - Search and analyze arXiv research papers. `Py` `local`
 - [BioMCP](https://github.com/genomoncology/biomcp) - Biomedical research across PubMed and ClinicalTrials.gov. `Py` `local`
 - [PapersWithCode](https://github.com/hbg/mcp-paperswithcode) - Search research papers, conferences, and associated codebases. `Py` `local`
-- [Folklore Clinical Variant Interpretation MCP](https://github.com/helena-bioinformatics/folklore-mcp) - Folklore MCP 2.0.0 offers 11 public tools for ACMG/AMP germline variant classification, gene profiles, disease associations and literature. A Folklore Bearer API key adds 18 case, approved-source and report tools at the same hosted endpoint. Results require qualified professional review. `Py` `remote` `official`
+- [Folklore Clinical Variant Interpretation MCP](https://github.com/helena-bioinformatics/folklore-mcp) - Query ACMG/AMP germline variant classification, gene profiles, disease associations and literature through 11 public tools with no account; case analysis needs a Folklore API key and credits. `Py` `remote`
 - [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search foods, nutrition facts, and barcodes. `TS` `local`
 - [cae-lanes](https://github.com/Amano-Tooko/cae-lanes) - Generate finite element study commands and check mesh convergence from solver output. `Py` `local`
 - [gget](https://github.com/longevity-genie/gget-mcp) - Bioinformatics and genomics toolkit wrapping the gget library. `Py` `local`
@@ -450,7 +452,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Home Assistant](https://github.com/voska/hass-mcp) - Control smart-home devices through Home Assistant. `Py` `local`
 - [Coreflux MQTT](https://github.com/CorefluxCommunity/Coreflux-MQTT-MCP-Server) - MQTT automation hub for interacting with IoT devices. `C#` `local`
 - [Congress](https://github.com/amurshak/congressMCP) - Query US legislative data from Congress.gov. `Py` `local`
-- [Airscale](https://docs.airscale.io/mcp/airscale-mcp-server) - Search and enrich B2B companies and people, find verified work emails and phone numbers through waterfall enrichment across 30+ data providers, and run AI lead research; 14-day free trial, then paid plans from USD 49 a month. `remote` `official`
+- [Airscale](https://docs.airscale.io/mcp/airscale-mcp-server) - Search and enrich B2B companies and people, find verified work emails and phone numbers through waterfall enrichment across 30+ data providers, and run AI lead research; paid plans from USD 49 a month for 4,000 credits. `remote` `official`
 - [Leadsets](https://www.leadsets.ai/docs/mcp) - Search and enrich B2B people and companies, verify work emails and read public company and careers pages through a hosted server that needs a Leadsets API key; free tier of 1,000 enrichments and 100 search records, Solo USD 29 a month. `remote` `official`
 - [eSignatures](https://github.com/esignaturescom/mcp-server-esignatures) - Draft, review, and send contracts and templates. `Py` `local` `official`
 - [ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server) - Look up product pricing by barcode, ASIN, or URL. `TS` `local` `official`
