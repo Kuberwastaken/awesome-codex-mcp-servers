@@ -2117,7 +2117,7 @@
       "id": "bitpont-mcp",
       "name": "Bitpont MCP",
       "url": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
-      "description": "Bitpont MCP is a Model Context Protocol server for decentralized finance (DeFi) that enables AI agents to discover onchain markets, compare cross-chain routes, and prepare wallet-authorized transactions.",
+      "description": "Discover onchain markets, compare swap and bridge routes and prepare wallet-signed transactions across 13 product groups and 1,253 operations; public lookups need no account, and a connection is never spending authority.",
       "category": "Finance and payments",
       "languages": [],
       "runs": "remote",

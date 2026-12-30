@@ -378,7 +378,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Xero](https://github.com/XeroAPI/xero-mcp-server) - Manage invoices, contacts, and accounting data. `TS` `local` `official`
 - [Chargebee](https://github.com/chargebee/agentkit) - Connect agents to the Chargebee subscription-billing platform. `TS` `local` `official`
 - [CoinGecko](https://github.com/coingecko/coingecko-typescript) - Crypto price and market data across coins and exchanges. `TS` `local/remote` `official`
-- [Bitpont MCP](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) - Bitpont MCP is a Model Context Protocol server for decentralized finance (DeFi) that enables AI agents to discover onchain markets, compare cross-chain routes, and prepare wallet-authorized transactions. `remote` `official`
+- [Bitpont MCP](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) - Discover onchain markets, compare swap and bridge routes and prepare wallet-signed transactions across 13 product groups and 1,253 operations; public lookups need no account, and a connection is never spending authority. `remote` `official`
 - [Financial Datasets](https://github.com/financial-datasets/mcp-server) - Stock-market and fundamentals data built for agents. `Py` `local`
 - [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) - Free crypto news wire ranked by market impact, with search, topic pages, a daily AI digest, and beta Bitcoin signals that give direction and confidence only. `remote` `official`
 - [Equibles](https://equibles.com/docs/mcp) - Company filings, fundamentals, earnings call transcripts, institutional holdings, insider trades, and options data; free tier of 100 requests a day with paid plans for more. `C#` `remote` `official`
