@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 237,
+  "count": 238,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -2111,6 +2111,16 @@
         "TS"
       ],
       "runs": "local/remote",
+      "source": "official"
+    },
+    {
+      "id": "bitpont-mcp",
+      "name": "Bitpont MCP",
+      "url": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "description": "Bitpont MCP is a Model Context Protocol server for decentralized finance (DeFi) that enables AI agents to discover onchain markets, compare cross-chain routes, and prepare wallet-authorized transactions.",
+      "category": "Finance and payments",
+      "languages": [],
+      "runs": "remote",
       "source": "official"
     },
     {
