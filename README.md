@@ -338,6 +338,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 ## Communication
 
 - [Slack](https://github.com/korotovsky/slack-mcp-server) - Access Slack workspaces over stdio, SSE, and HTTP with smart history. `Go` `local/remote`
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Shared coordination rooms where parallel agents connect over stdio or Streamable HTTP to message, cross-review diffs, discover public rooms, and wake each other via mentions and schedules. `TS` `local/remote` `official`
 - [WhatsApp](https://github.com/lharries/whatsapp-mcp) - Search, read, and send personal WhatsApp messages and media. `Go` `local`
 - [Gmail](https://github.com/GongRzhe/Gmail-MCP-Server) - Send, search, and manage Gmail with automatic OAuth. `TS` `local`
 - [Senumo](https://senumo.com/) - Check mailbox capacity, draft replies and schedule Gmail campaigns that stop following up when a recipient replies; needs a paid Senumo workspace at USD 5 a month with your Gmail connected and owner approval before each send. `TS` `remote` `official`
