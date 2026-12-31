@@ -422,6 +422,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [IPLocate](https://github.com/iplocate/mcp-server-iplocate) - IP geolocation, network info, and proxy detection. `TS` `local` `official`
 - [AccuWeather](https://github.com/TimLukaHorstmann/mcp-weather) - Weather forecasts via the AccuWeather API. `TS` `local`
 - [Globalping](https://github.com/jsdelivr/globalping-mcp-server) - Run ping, traceroute, and DNS probes from global locations. `TS` `local` `official`
+- [Shelf Travel](https://github.com/CYSCYS14/seoulshelf-mcp) - Plans day-by-day trips in Korea and 21 other countries with estimated costs, travel times, booking links, and duty-free rules. `remote` `official`
 
 ## Media and entertainment
 
