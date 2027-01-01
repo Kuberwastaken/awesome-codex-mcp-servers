@@ -308,6 +308,8 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [SiteGround](https://www.siteground.com/blog/siteground-mcp) - Deploy and manage Node.js apps on SiteGround hosting: launch, update, debug, and roll back from chat; included with a SiteGround hosting plan, which renews from USD 17.99 a month. `remote` `official`
 - [DC Hub](https://gitlab.com/azmartone671/dchub-mcp-server) - Live data-center, power, grid, interconnection-queue and fiber intelligence for site selection, including a daily Data Center Power Index (DCPI); free plan with daily limits, credit packs from USD 5. `TS` `remote` `official`
 
+- [MOTSELL VPS Catalog](https://github.com/motsell/vps-catalog-mcp) - Query public MOTSELL VPS plans via the read-only find_vps_plans tool (Go SDK v1.7.0) by CPU, RAM, disk, plan code, and term with no API key or location filter. `Go` `local` `official`
+
 ## Monitoring and observability
 
 - [Sentry](https://github.com/getsentry/toolkit) - Retrieve issues, stack traces, and Seer AI analysis. `TS` `local/remote` `official`
